@@ -1,0 +1,16 @@
+vk:
+  app:
+    token: d168291bd168291bd168291b53d2794ce8dd168d168291bb203e7c0a4489fbe109f14b1
+    app-id: 51471859
+spring:
+  rabbitmq:
+    addresses: rabbitmq:5672
+rabbitmq:
+  exchanges:
+    internal: internal.exchange
+  queues:
+    vk-service: vk-service.queue
+  routing-keys:
+    internal-vk-service: internal.vk-service.routing-key
+server:
+  port: 8081
